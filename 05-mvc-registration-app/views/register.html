@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>User Registration</title>
+  <style>
+    body { font-family: Arial; background: #f2f2f2; padding: 30px; }
+    form { background: white; padding: 20px; border-radius: 10px; width: 400px; margin: auto; }
+    input, select { width: 100%; padding: 8px; margin: 8px 0; }
+    button { background: #007bff; color: white; border: none; padding: 10px; width: 100%; border-radius: 5px; }
+  </style>
+</head>
+<body>
+  <h2 align="center">Register New User</h2>
+  <form action="/register" method="POST">
+    <input type="text" name="first_name" placeholder="First Name" required>
+    <input type="text" name="last_name" placeholder="Last Name" required>
+    <input type="email" name="email" placeholder="Email" required>
+    <select name="gender" required>
+      <option value="">Select Gender</option>
+      <option value="Male">Male</option>
+      <option value="Female">Female</option>
+      <option value="Other">Other</option>
+    </select>
+    <input type="text" name="job_title" placeholder="Job Title" required>
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>

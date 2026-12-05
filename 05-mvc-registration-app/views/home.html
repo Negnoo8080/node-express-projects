@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Home Page</title>
+  <script>
+    window.onload = function() {
+      const params = new URLSearchParams(window.location.search);
+      const name = params.get("name");
+      document.getElementById("welcome").textContent = "Welcome, " + name + "!";
+    }
+  </script>
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 50px;">
+  <h1 id="welcome">Welcome!</h1>
+</body>
+</html>
