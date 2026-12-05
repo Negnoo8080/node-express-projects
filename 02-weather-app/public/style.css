@@ -1,0 +1,114 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+        sans-serif;
+    margin: 0;
+    padding: 40px 16px;
+    background: #f3f4f6;          /* light grey */
+    color: #111827;               /* near-black */
+    display: flex;
+    flex-direction: column;       /* title + card in a column */
+    align-items: center;          /* centered on the page */
+}
+
+/* ===== Title ===== */
+h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    margin: 0 0 24px 0;
+    color: #312e81;               /* muted professional purple */
+}
+
+/* ===== Main card ===== */
+.card {
+    width: 100%;
+    max-width: 420px;
+    background: #ffffff;
+    border-radius: 8px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.08);
+    padding: 24px 20px;
+}
+
+/* ===== Form ===== */
+#cityForm {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* Input */
+#cityInput {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 0.95rem;
+    outline: none;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+#cityInput:focus {
+    border-color: #4c1d95;        /* purple accent */
+    box-shadow: 0 0 0 1px #4c1d95;
+}
+
+/* Button */
+button {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: none;
+    background: #4c1d95;          /* solid, serious purple */
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s ease, transform 0.1s ease;
+}
+
+button:hover {
+    background: #4330a3;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* ===== Error text ===== */
+.error {
+    margin-top: 6px;
+    font-size: 0.85rem;
+    color: #b91c1c;
+}
+
+/* ===== Result area ===== */
+#result {
+    margin-top: 18px;
+    padding: 14px 12px;
+    background: #f9fafb;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    border-left: 3px solid #4c1d95;   /* subtle purple bar */
+    font-size: 0.95rem;
+}
+
+#result h2 {
+    margin: 0 0 8px 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+/* Small fade-in for result (optional, still professional) */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(4px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+#result {
+    animation: fadeIn 0.2s ease-out;
+}
