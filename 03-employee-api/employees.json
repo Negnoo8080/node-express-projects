@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "firstName": "Sara",
+    "lastName": "Ahmadi",
+    "email": "sara.ahmadi@example.com",
+    "gender": "Female",
+    "jobTitle": "Developer",
+    "department": "IT"
+  }
+]
